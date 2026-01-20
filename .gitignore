@@ -1,0 +1,9 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# App settings (secrets)
+appsettings.json
